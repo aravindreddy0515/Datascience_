@@ -1,0 +1,8 @@
+x = 2 
+d1={}
+while x<100:
+    if x%2 ==0:
+        d1[x]= x**2
+         
+    x= x+1
+print(d1)
